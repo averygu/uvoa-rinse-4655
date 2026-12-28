@@ -1,0 +1,216 @@
+{
+  "project": "UVOA 01",
+  "movie": {
+    "filename": "UVOA_01_master.mp4",
+    "sha256": "97e216a113108e9fb0858022e2d4f94050586b0fef3430f95dfe1dc02c7880ee",
+    "frames": 1440,
+    "rate": 24,
+    "duration": "60",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "bytes": 31025667,
+    "video_only": true,
+    "unique_decoded": 1440,
+    "adjacent_repeat_1based": []
+  },
+  "first_frame": 1,
+  "first_pts": 0,
+  "pts_increment": 1000,
+  "time_base": "1/24000",
+  "total_frames": 1440,
+  "number_of_keyframes": 62,
+  "all_shots_start_at_keyframes": true,
+  "content_compared": 1440,
+  "test": "For each decoded frame, transform BT.709 YUV to full-range sRGB. Compare RGB8 to the corresponding RGB16 PNG read as RGB8. Errors in 8-bit code values.",
+  "mean_abs_error": 1.156,
+  "worst_frame_by_mean_abs": [
+    287,
+    2.4718
+  ],
+  "shots": [
+    {
+      "shot": "S01",
+      "first": 1,
+      "last": 96,
+      "frames": 96,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 96,
+      "mean_abs_8bit": 0.89259,
+      "worst_frame_by_mean_abs": [
+        26,
+        0.96038
+      ]
+    },
+    {
+      "shot": "S02",
+      "first": 97,
+      "last": 192,
+      "frames": 96,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 96,
+      "mean_abs_8bit": 1.08953,
+      "worst_frame_by_mean_abs": [
+        176,
+        1.19491
+      ]
+    },
+    {
+      "shot": "S03",
+      "first": 193,
+      "last": 288,
+      "frames": 96,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 96,
+      "mean_abs_8bit": 2.06811,
+      "worst_frame_by_mean_abs": [
+        287,
+        2.4718
+      ]
+    },
+    {
+      "shot": "S04",
+      "first": 289,
+      "last": 408,
+      "frames": 120,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 120,
+      "mean_abs_8bit": 0.85435,
+      "worst_frame_by_mean_abs": [
+        332,
+        0.9266
+      ]
+    },
+    {
+      "shot": "S05",
+      "first": 409,
+      "last": 504,
+      "frames": 96,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 96,
+      "mean_abs_8bit": 0.99763,
+      "worst_frame_by_mean_abs": [
+        470,
+        1.06425
+      ]
+    },
+    {
+      "shot": "S06",
+      "first": 505,
+      "last": 600,
+      "frames": 96,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 96,
+      "mean_abs_8bit": 1.11777,
+      "worst_frame_by_mean_abs": [
+        527,
+        1.25101
+      ]
+    },
+    {
+      "shot": "S07",
+      "first": 601,
+      "last": 696,
+      "frames": 96,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 96,
+      "mean_abs_8bit": 0.91772,
+      "worst_frame_by_mean_abs": [
+        686,
+        1.02312
+      ]
+    },
+    {
+      "shot": "S08",
+      "first": 697,
+      "last": 786,
+      "frames": 90,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 90,
+      "mean_abs_8bit": 1.71194,
+      "worst_frame_by_mean_abs": [
+        784,
+        1.94202
+      ]
+    },
+    {
+      "shot": "S09",
+      "first": 787,
+      "last": 870,
+      "frames": 84,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 84,
+      "mean_abs_8bit": 1.77341,
+      "worst_frame_by_mean_abs": [
+        833,
+        1.88154
+      ]
+    },
+    {
+      "shot": "S10",
+      "first": 871,
+      "last": 948,
+      "frames": 78,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 78,
+      "mean_abs_8bit": 1.87807,
+      "worst_frame_by_mean_abs": [
+        893,
+        2.3666
+      ]
+    },
+    {
+      "shot": "S11",
+      "first": 949,
+      "last": 1044,
+      "frames": 96,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 96,
+      "mean_abs_8bit": 0.84192,
+      "worst_frame_by_mean_abs": [
+        1038,
+        0.95933
+      ]
+    },
+    {
+      "shot": "S12",
+      "first": 1045,
+      "last": 1164,
+      "frames": 120,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 120,
+      "mean_abs_8bit": 0.86175,
+      "worst_frame_by_mean_abs": [
+        1134,
+        0.91621
+      ]
+    },
+    {
+      "shot": "S13",
+      "first": 1165,
+      "last": 1260,
+      "frames": 96,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 96,
+      "mean_abs_8bit": 1.07901,
+      "worst_frame_by_mean_abs": [
+        1205,
+        1.1986
+      ]
+    },
+    {
+      "shot": "S14",
+      "first": 1261,
+      "last": 1440,
+      "frames": 180,
+      "keyframe": true,
+      "comparedRGB16ToDecodedBT709": 180,
+      "mean_abs_8bit": 0.80426,
+      "worst_frame_by_mean_abs": [
+        1307,
+        0.88377
+      ]
+    }
+  ]
+}

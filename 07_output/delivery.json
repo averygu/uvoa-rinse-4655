@@ -1,0 +1,15 @@
+{
+  "filename": "UVOA_01_master.mp4",
+  "sha256": "97e216a113108e9fb0858022e2d4f94050586b0fef3430f95dfe1dc02c7880ee",
+  "frames": 1440,
+  "rate": 24,
+  "duration": "60",
+  "dimensions": [
+    1280,
+    720
+  ],
+  "bytes": 31025667,
+  "video_only": true,
+  "unique_decoded": 1440,
+  "adjacent_repeat_1based": []
+}
