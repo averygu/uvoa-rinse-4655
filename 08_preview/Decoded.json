@@ -1,0 +1,199 @@
+[
+  {
+    "filename": "UVOA_01_proxy.mp4",
+    "sha256": "955d600f71211d07ab2bfb34797369802a53e75bb7f8e626ae15d4edd8424632",
+    "frames": 1440,
+    "rate": 24,
+    "duration": "60",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 9191794,
+    "video_only": true,
+    "unique_decoded": 1440,
+    "adjacent_repeat_1based": []
+  },
+  {
+    "filename": "S01.mp4",
+    "sha256": "f6556ce7bec1acbab2a74a11fa3552bf7ec554d12d6139b67caf5cc43c684b76",
+    "frames": 96,
+    "rate": 24,
+    "duration": "4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 82136,
+    "video_only": true
+  },
+  {
+    "filename": "S02.mp4",
+    "sha256": "30b53720719656b58e559914b47ed8fd2768fa227ac4e7de083337aa8e76ba68",
+    "frames": 96,
+    "rate": 24,
+    "duration": "4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 132018,
+    "video_only": true
+  },
+  {
+    "filename": "S03.mp4",
+    "sha256": "2641a067daf28475d492a6d67f4705cd83119c99bcb16546b879a61b6bb5820d",
+    "frames": 96,
+    "rate": 24,
+    "duration": "4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 346019,
+    "video_only": true
+  },
+  {
+    "filename": "S04.mp4",
+    "sha256": "363acf47b868107a3881d00f25bf2af9dbd8b9db5e522dac1db36cf1e3afda7d",
+    "frames": 120,
+    "rate": 24,
+    "duration": "5",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 73276,
+    "video_only": true
+  },
+  {
+    "filename": "S05.mp4",
+    "sha256": "0cd6fb98676abda843137a642d1193efb8c1535275fb678f4ec54e9b6a1880c7",
+    "frames": 96,
+    "rate": 24,
+    "duration": "4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 134153,
+    "video_only": true
+  },
+  {
+    "filename": "S06.mp4",
+    "sha256": "074709876443d8004f8634c4321105280f99663e1beec698b58e4ce75d2f90f1",
+    "frames": 96,
+    "rate": 24,
+    "duration": "4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 133990,
+    "video_only": true
+  },
+  {
+    "filename": "S07.mp4",
+    "sha256": "cd4b06f99b857b5754ad363da79abde1826a3286b733812ac213743bacf883fb",
+    "frames": 96,
+    "rate": 24,
+    "duration": "4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 79434,
+    "video_only": true
+  },
+  {
+    "filename": "S08.mp4",
+    "sha256": "51931dcf432477350abd6084b1e8746042947b540a1cba7d15e3795a7b4ce3e6",
+    "frames": 90,
+    "rate": 24,
+    "duration": "15/4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 216770,
+    "video_only": true
+  },
+  {
+    "filename": "S09.mp4",
+    "sha256": "b8654ce03ee2e10b78b10a64304e61ad8e5378e1caffa835c037c37145272cce",
+    "frames": 84,
+    "rate": 24,
+    "duration": "7/2",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 368893,
+    "video_only": true
+  },
+  {
+    "filename": "S10.mp4",
+    "sha256": "2a3a8f716486eb667119c5effa0491367e19beb4c2c7562e9ecf999c6c1b05cf",
+    "frames": 78,
+    "rate": 24,
+    "duration": "13/4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 391216,
+    "video_only": true
+  },
+  {
+    "filename": "S11.mp4",
+    "sha256": "30aa6649289694c84a2b54b9b7d50edb88106d8e27ef6df9f1693b9220ca9361",
+    "frames": 96,
+    "rate": 24,
+    "duration": "4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 66488,
+    "video_only": true
+  },
+  {
+    "filename": "S12.mp4",
+    "sha256": "5731a0feed47721e8339cd8b4651e6857a2fa1500d40d807b9a97913ec1aece5",
+    "frames": 120,
+    "rate": 24,
+    "duration": "5",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 77237,
+    "video_only": true
+  },
+  {
+    "filename": "S13.mp4",
+    "sha256": "7885c39460809c03f99ac0ad5874e3b25ff907154e7f31c35e302e0a935af86b",
+    "frames": 96,
+    "rate": 24,
+    "duration": "4",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 130103,
+    "video_only": true
+  },
+  {
+    "filename": "S14.mp4",
+    "sha256": "236668f5f691389c82020095ada0ba65c24eeaeef5962bdee2cd2f3538fe0e6d",
+    "frames": 180,
+    "rate": 24,
+    "duration": "15/2",
+    "dimensions": [
+      512,
+      288
+    ],
+    "bytes": 163041,
+    "video_only": true
+  }
+]

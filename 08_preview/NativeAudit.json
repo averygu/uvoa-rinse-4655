@@ -1,0 +1,208 @@
+{
+  "liquid_metric": "pre-subdivision vertices in mm",
+  "render_only_catmull_clark": 1,
+  "blender": "5.2.6 LTS",
+  "scenes": 14,
+  "objects": 104,
+  "materials": 21,
+  "actions": 61,
+  "camera_frames": 1440,
+  "liquid_frames": 252,
+  "liquid_vertices": 3798992,
+  "liquid_max_mm": 0.0,
+  "bend_values": 69120,
+  "max_bend_error_rad": 2.2360610932303793e-09,
+  "bearing_samples": 697,
+  "max_axis_error_mm": 0.0,
+  "max_basis_error": 1.2293457984924316e-07,
+  "max_bend_deg": 3.2104826080403037,
+  "sections": [
+    {
+      "frame": 757,
+      "shared_surface": false,
+      "below_inlet_wings": [
+        0,
+        0
+      ],
+      "isolated_below_2p5": 0
+    },
+    {
+      "frame": 786,
+      "shared_surface": true,
+      "below_inlet_wings": [
+        1081,
+        2694
+      ],
+      "isolated_below_2p5": 4
+    },
+    {
+      "frame": 798,
+      "shared_surface": true,
+      "below_inlet_wings": [
+        1143,
+        1780
+      ],
+      "isolated_below_2p5": 5
+    },
+    {
+      "frame": 828,
+      "shared_surface": true,
+      "below_inlet_wings": [
+        975,
+        1609
+      ],
+      "isolated_below_2p5": 6
+    },
+    {
+      "frame": 866,
+      "shared_surface": true,
+      "below_inlet_wings": [
+        476,
+        1514
+      ],
+      "isolated_below_2p5": 9
+    },
+    {
+      "frame": 924,
+      "shared_surface": false,
+      "below_inlet_wings": [
+        2137,
+        2471
+      ],
+      "isolated_below_2p5": 13
+    },
+    {
+      "frame": 948,
+      "shared_surface": false,
+      "below_inlet_wings": [
+        1541,
+        3305
+      ],
+      "isolated_below_2p5": 10
+    }
+  ],
+  "fall": [
+    {
+      "frame": 920,
+      "vertices": 28,
+      "xyz_mm": [
+        -11.31346,
+        1.13456,
+        -8.39529
+      ],
+      "projected_xy": [
+        126,
+        621
+      ],
+      "first_hit_near_centre": true
+    },
+    {
+      "frame": 921,
+      "vertices": 30,
+      "xyz_mm": [
+        -11.3297,
+        1.15932,
+        -8.53683
+      ],
+      "projected_xy": [
+        118,
+        619
+      ],
+      "first_hit_near_centre": true
+    },
+    {
+      "frame": 922,
+      "vertices": 30,
+      "xyz_mm": [
+        -11.32277,
+        1.16235,
+        -8.83359
+      ],
+      "projected_xy": [
+        110,
+        624
+      ],
+      "first_hit_near_centre": true
+    },
+    {
+      "frame": 923,
+      "vertices": 24,
+      "xyz_mm": [
+        -11.30527,
+        1.18165,
+        -9.07071
+      ],
+      "projected_xy": [
+        103,
+        627
+      ],
+      "first_hit_near_centre": true
+    },
+    {
+      "frame": 924,
+      "vertices": 26,
+      "xyz_mm": [
+        -11.34966,
+        1.23507,
+        -9.32941
+      ],
+      "projected_xy": [
+        95,
+        630
+      ],
+      "first_hit_near_centre": true
+    },
+    {
+      "frame": 925,
+      "vertices": 26,
+      "xyz_mm": [
+        -11.35233,
+        1.24076,
+        -9.56255
+      ],
+      "projected_xy": [
+        86,
+        633
+      ],
+      "first_hit_near_centre": true
+    },
+    {
+      "frame": 926,
+      "vertices": 26,
+      "xyz_mm": [
+        -11.35545,
+        1.24591,
+        -9.73821
+      ],
+      "projected_xy": [
+        78,
+        633
+      ],
+      "first_hit_near_centre": true
+    },
+    {
+      "frame": 927,
+      "vertices": 24,
+      "xyz_mm": [
+        -11.34614,
+        1.2744,
+        -10.07393
+      ],
+      "projected_xy": [
+        71,
+        641
+      ],
+      "first_hit_near_centre": true
+    }
+  ],
+  "nominal_clearances_mm": {
+    "retention_gap": 0.081,
+    "D_radius": 0.27,
+    "D_flat_with_index": 0.215,
+    "gasket": 0.18,
+    "socket_roof": 1.35,
+    "shoulder_to_step": 0.44999,
+    "index_clearance": 0.06001
+  },
+  "compact_f924": 3
+}
