@@ -1,0 +1,44 @@
+[
+  {
+    "first": 1,
+    "last": 36,
+    "file": "Jet_001-036.abc",
+    "sha256": "90fd95a1824fd29024efaac9244a63a2ef545d12520256dfb952525a3f2c9094"
+  },
+  {
+    "first": 37,
+    "last": 72,
+    "file": "Jet_037-072.abc",
+    "sha256": "21fcf24949493276534afeaf19326be0b81a67f224af21498cc3aaecccaa6b87"
+  },
+  {
+    "first": 73,
+    "last": 108,
+    "file": "Jet_073-108.abc",
+    "sha256": "1c84131b98f2907e52cd962e515d95f95d54104fbba6a38e8005efa466ddf76c"
+  },
+  {
+    "first": 109,
+    "last": 144,
+    "file": "Jet_109-144.abc",
+    "sha256": "59edf7e407ef6bcc434c5581de18393bccf70540c4c812a7f90610c8afeb44c9"
+  },
+  {
+    "first": 145,
+    "last": 180,
+    "file": "Jet_145-180.abc",
+    "sha256": "743d0892dbe2a352793d45976859b51b0ebd749e765dd6b20d4ef8149a64f544"
+  },
+  {
+    "first": 181,
+    "last": 216,
+    "file": "Jet_181-216.abc",
+    "sha256": "182e94ec8a282f637144fbf12dc4b163531e1e18cc4451c91565c43eba7cb30c"
+  },
+  {
+    "first": 217,
+    "last": 252,
+    "file": "Jet_217-252.abc",
+    "sha256": "7d2e254af7a3141baad8bd49e4184a19243d25fdf4514c60f34ea30c73e7a24b"
+  }
+]

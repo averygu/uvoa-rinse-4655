@@ -1,0 +1,105 @@
+object,type,parent,collections,scene_ids,action,data_action,materials,modifiers,vertices,polygons
+888 tapered strands | three rings + core,MESH,REFILL | shoulder origin,05  Filaments  /  24 clusters,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,12  Frost fibres / 11  Aqua fibres / 13  Deep fibres / 14  Citrus fibres,ARMATURE,56832,51504
+Base | copper lead,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,10  Sunset alloy,,960,960
+Base | flush seam,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,08  Dark chrome,,384,290
+Base | maker insert,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,05  Mineral jade,,288,194
+Base | non-slip perimeter,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,04  Dark gasket,,960,960
+Base | porcelain heel,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,01  Warm enamel,,1056,962
+Camera 01,CAMERA,,S01 Rim | cameras + water,S01,Camera 01Action,,,,0,0
+Camera 02,CAMERA,,S02 Switch | cameras + water,S02,Camera 02Action,,,,0,0
+Camera 03,CAMERA,,S03 Flex | cameras + water,S03,Camera 03Action,,,,0,0
+Camera 04,CAMERA,,S04 Lift | cameras + water,S04,Camera 04Action,,,,0,0
+Camera 05,CAMERA,,S05 Axle | cameras + water,S05,Camera 05Action,,,,0,0
+Camera 06,CAMERA,,S06 Cup | cameras + water,S06,Camera 06Action,,,,0,0
+Camera 07,CAMERA,,S07 Turn | cameras + water,S07,Camera 07Action,,,,0,0
+Camera 08,CAMERA,,S08 Jet | cameras + water,S08,Camera 08Action,,,,0,0
+Camera 09,CAMERA,,S09 Divide | cameras + water,S09,Camera 09Action,,,,0,0
+Camera 10,CAMERA,,S10 Drop | cameras + water,S10,Camera 10Action,,,,0,0
+Camera 11,CAMERA,,S11 Align | cameras + water,S11,Camera 11Action,,,,0,0
+Camera 12,CAMERA,,S12 Join | cameras + water,S12,Camera 12Action,,,,0,0
+Camera 13,CAMERA,,S13 On | cameras + water,S13,Camera 13Action,,,,0,0
+Camera 14,CAMERA,,S14 Pack | cameras + water,S14,Camera 14Action,,,,0,0
+Citrus period,MESH,End frame | edition 01,S14 Pack | cameras + water,S14,,,18  Pack | red,,128,114
+Dial | gasket,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,04  Dark gasket,,864,794
+Dial | key,MESH,SWITCH | travel,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,07  Tangelo,,1224,1154
+Dial | knurled setting,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,09  Sputtered silver,,2112,1936
+Dial | outer lip,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,08  Dark chrome,,864,794
+Dial | power,MESH,SWITCH | travel,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,17  Pack | cream,,459,445
+Dial | sun gap,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,10  Sunset alloy,,864,794
+Drive | D face index,MESH,SPINDLE | drive,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,08  Dark chrome,,72,65
+Drive | D spindle,MESH,SPINDLE | drive,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,09  Sputtered silver,,672,578
+Drive | lip 1,MESH,SPINDLE | drive,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,04  Dark gasket,,960,960
+Drive | lip 2,MESH,SPINDLE | drive,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,07  Tangelo,,960,960
+Drive | retention annulus,MESH,GRIP | transport,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,09  Sputtered silver,,960,960
+Drive | stem,MESH,SPINDLE | drive,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,08  Dark chrome,,480,386
+Edition | I,MESH,End frame | edition 01,S14 Pack | cameras + water,S14,,,19  Pack | mint,,81,74
+Edition | O,MESH,End frame | edition 01,S14 Pack | cameras + water,S14,,,19  Pack | mint,,324,324
+Edition | split strokes,MESH,End frame | edition 01,S14 Pack | cameras + water,S14,,,19  Pack | mint,,144,130
+End frame | edition 01,EMPTY,Camera 14,S14 Pack | cameras + water,S14,End frame | edition 01Action,,,,0,0
+FLEX | calibrated tips,ARMATURE,REFILL | shoulder origin,05  Filaments  /  24 clusters,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,FLEX | calibrated tipsAction,,,,0,0
+GRIP | transport,EMPTY,,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,GRIP | transportAction,,,,0,0
+Grip | 38 curved fins,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,05  Mineral jade,,13680,13452
+Grip | piping 0,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,06  Cool inlay,,135,128
+Grip | piping 148,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,06  Cool inlay,,135,128
+Grip | reverse inlay,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,03  Petrol grip,,1788,1628
+Grip | warm porcelain barrel,MESH,GRIP | transport,01  Grip  /  overmould,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,02  Pearl shell,,1728,1634
+Jet 1 | 0697 - 0732,MESH,,S08 Jet | cameras + water,S08,Jet 1 | 0697 - 0732Action,,"20  Rinse | clear, cool, meniscus",MESH_SEQUENCE_CACHE / SUBSURF,1002,2000
+Jet 2 | 0733 - 0768,MESH,,S08 Jet | cameras + water,S08,Jet 2 | 0733 - 0768Action,,"20  Rinse | clear, cool, meniscus",MESH_SEQUENCE_CACHE / SUBSURF,3320,6612
+Jet 3 | 0769 - 0804,MESH,,S08 Jet | cameras + water / S09 Divide | cameras + water,S08 S09,Jet 3 | 0769 - 0804Action,,"20  Rinse | clear, cool, meniscus",MESH_SEQUENCE_CACHE / SUBSURF,13578,27164
+Jet 4 | 0805 - 0840,MESH,,S09 Divide | cameras + water,S09,Jet 4 | 0805 - 0840Action,,"20  Rinse | clear, cool, meniscus",MESH_SEQUENCE_CACHE / SUBSURF,18132,36272
+Jet 5 | 0841 - 0876,MESH,,S09 Divide | cameras + water / S10 Drop | cameras + water,S09 S10,Jet 5 | 0841 - 0876Action,,"20  Rinse | clear, cool, meniscus",MESH_SEQUENCE_CACHE / SUBSURF,22296,44596
+Jet 6 | 0877 - 0912,MESH,,S10 Drop | cameras + water,S10,Jet 6 | 0877 - 0912Action,,"20  Rinse | clear, cool, meniscus",MESH_SEQUENCE_CACHE / SUBSURF,22004,44008
+Jet 7 | 0913 - 0948,MESH,,S10 Drop | cameras + water,S10,Jet 7 | 0913 - 0948Action,,"20  Rinse | clear, cool, meniscus",MESH_SEQUENCE_CACHE / SUBSURF,17648,35260
+LED | gauge,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,06  Cool inlay,,336,306
+LED | light 1,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,16  Powered indicator,,864,794
+LED | light 2,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,16  Powered indicator,,864,794
+LED | light 3,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,16  Powered indicator,,864,794
+LED | recess 1,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,04  Dark gasket,,792,722
+LED | recess 2,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,04  Dark gasket,,792,722
+LED | recess 3,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,04  Dark gasket,,792,722
+Monogram | cradle,MESH,End frame | edition 01,S14 Pack | cameras + water,S14,,,17  Pack | cream,,531,510
+Monogram | curved return,MESH,End frame | edition 01,S14 Pack | cameras + water,S14,,,19  Pack | mint,,387,380
+Monogram | sun,MESH,End frame | edition 01,S14 Pack | cameras + water,S14,,,18  Pack | red,,128,114
+Neck | break,MESH,GRIP | transport,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,08  Dark chrome,,960,960
+Neck | embossed index,MESH,GRIP | transport,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,05  Mineral jade,,1728,1584
+Neck | index,MESH,GRIP | transport,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,07  Tangelo,,72,65
+Neck | ridge,MESH,GRIP | transport,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,04  Dark gasket,,1920,1920
+Neck | seal,MESH,GRIP | transport,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,05  Mineral jade,,960,960
+REFILL | shoulder origin,EMPTY,,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,REFILL | shoulder originAction,,,,0,0
+Refill | D aperture trace,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,10  Sunset alloy,,384,384
+Refill | base piping,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,06  Cool inlay,,960,960
+Refill | enamel break,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,08  Dark chrome,,960,960
+Refill | line of ascent,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,07  Tangelo,,81,74
+"Refill | open D socket, 16.4 deep",MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,02  Pearl shell / 03  Petrol grip / 08  Dark chrome / 05  Mineral jade,,3264,3170
+Refill | orange registration,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,07  Tangelo,,72,65
+Refill | reverse grooves,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,06  Cool inlay,,2232,2176
+Refill | root collars,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,04  Dark gasket,,6720,6720
+Refill | socket gauges,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,06  Cool inlay,,1440,1320
+Refill | steel target,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,09  Sputtered silver,,960,960
+Refill | wet deck,MESH,REFILL | shoulder origin,04  Refill  /  sleeve + bed,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,02  Pearl shell / 05  Mineral jade / 06  Cool inlay,,550,502
+S01 | glass bead 00,MESH,Studio 01 | air globes,S01 Rim | cameras + water,S01,S01 | glass bead 00Action,,21  Cast lens | backdrop only,,648,614
+S01 | glass bead 01,MESH,Studio 01 | air globes,S01 Rim | cameras + water,S01,S01 | glass bead 01Action,,21  Cast lens | backdrop only,,648,614
+S01 | glass bead 02,MESH,Studio 01 | air globes,S01 Rim | cameras + water,S01,S01 | glass bead 02Action,,21  Cast lens | backdrop only,,648,614
+S01 | glass bead 03,MESH,Studio 01 | air globes,S01 Rim | cameras + water,S01,S01 | glass bead 03Action,,21  Cast lens | backdrop only,,648,614
+S01 | glass bead 04,MESH,Studio 01 | air globes,S01 Rim | cameras + water,S01,S01 | glass bead 04Action,,21  Cast lens | backdrop only,,648,614
+S01 | glass bead 05,MESH,Studio 01 | air globes,S01 Rim | cameras + water,S01,S01 | glass bead 05Action,,21  Cast lens | backdrop only,,648,614
+S07 | glass bead 00,MESH,Studio 07 | air globes,S07 Turn | cameras + water,S07,S07 | glass bead 00Action,,21  Cast lens | backdrop only,,648,614
+S07 | glass bead 01,MESH,Studio 07 | air globes,S07 Turn | cameras + water,S07,S07 | glass bead 01Action,,21  Cast lens | backdrop only,,648,614
+S07 | glass bead 02,MESH,Studio 07 | air globes,S07 Turn | cameras + water,S07,S07 | glass bead 02Action,,21  Cast lens | backdrop only,,648,614
+S07 | glass bead 03,MESH,Studio 07 | air globes,S07 Turn | cameras + water,S07,S07 | glass bead 03Action,,21  Cast lens | backdrop only,,648,614
+S14 | glass bead 00,MESH,Studio 14 | air globes,S14 Pack | cameras + water,S14,S14 | glass bead 00Action,,21  Cast lens | backdrop only,,648,614
+S14 | glass bead 01,MESH,Studio 14 | air globes,S14 Pack | cameras + water,S14,S14 | glass bead 01Action,,21  Cast lens | backdrop only,,648,614
+S14 | glass bead 02,MESH,Studio 14 | air globes,S14 Pack | cameras + water,S14,S14 | glass bead 02Action,,21  Cast lens | backdrop only,,648,614
+S14 | glass bead 03,MESH,Studio 14 | air globes,S14 Pack | cameras + water,S14,S14 | glass bead 03Action,,21  Cast lens | backdrop only,,648,614
+S14 | glass bead 04,MESH,Studio 14 | air globes,S14 Pack | cameras + water,S14,S14 | glass bead 04Action,,21  Cast lens | backdrop only,,648,614
+S14 | glass bead 05,MESH,Studio 14 | air globes,S14 Pack | cameras + water,S14,S14 | glass bead 05Action,,21  Cast lens | backdrop only,,648,614
+SPINDLE | drive,EMPTY,GRIP | transport,03  Coupler  /  eccentric key,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,SPINDLE | driveAction,,,,0,0
+SWITCH | travel,EMPTY,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,SWITCH | travelAction,,,,0,0
+Studio 01 | air globes,EMPTY,Camera 01,S01 Rim | cameras + water,S01,Studio 01 | air globesAction,,,,0,0
+Studio 07 | air globes,EMPTY,Camera 07,S07 Turn | cameras + water,S07,Studio 07 | air globesAction,,,,0,0
+Studio 14 | air globes,EMPTY,Camera 14,S14 Pack | cameras + water,S14,Studio 14 | air globesAction,,,,0,0
+Switch | flush frame,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,09  Sputtered silver,,936,866
+Switch | well,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,03  Petrol grip,,864,794
+UVOA | origin,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,07  Tangelo,,128,114
+UVOA | raised ink,MESH,GRIP | transport,02  Switch  /  index,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14,,,15  Flush silkscreen,,819,791
+Word glow | UVOA,MESH,End frame | edition 01,S14 Pack | cameras + water,S14,,,17  Pack | cream,,819,791

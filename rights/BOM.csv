@@ -1,0 +1,33 @@
+item,category,origin,packaged,evidence,attribution
+Product and socket,geometry,Project procedural model,yes,02_assets/Controls.csv,PaperKiteLab
+Tuft map,design table,Project dimensions,yes,02_assets/Tufts.csv,PaperKiteLab
+Rinse mesh,simulation,Project FLIP output,yes,03_cache/Bath/Rinse.blend,PaperKiteLab
+Cache strips,derived simulation,Project surface conversion,yes,03_cache/Surface/clips.json,PaperKiteLab
+Joint motion,animation,Project reduced-order coupling,yes,03_cache/TuftMode.csv,PaperKiteLab
+Surface and lights,materials,Studio node construction,yes,01_project/UVOA.blend,PaperKiteLab
+Staging,scenes,Original camera animation and set geometry,yes,02_assets/CameraPath.csv,PaperKiteLab
+UVOA wordmark,lettering,Procedural wordmark stroke meshes,yes,01_project/UVOA.blend,PaperKiteLab
+Brand icon,mark,Procedural 3D ripple and title strokes,yes,01_project/UVOA.blend,PaperKiteLab
+Preview icon,mark,Custom vector mark in offline viewer,yes,05_edit/Screen.template,PaperKiteLab
+Title and text,copy,AI-assisted project writing,yes,README.md,PaperKiteLab
+Footage,video,Project camera output,yes,08_preview/Decoded.json,PaperKiteLab
+Outside media,images audio music and video,None,no,rights/Provenance.md,None
+Fonts,embedded fonts,None,no,rights/Provenance.md,None
+Blender 5.2.6 LTS,external tool,Local Blender application and bpy,no,rights/Provenance.md,Tool not bundled
+Python and NumPy,external tool,Blender Python modules and local interpreter,no,rights/Provenance.md,Tool not bundled
+FFmpeg and FFprobe 6.0,external tool,Local command-line tools,no,rights/Provenance.md,Tool not bundled
+Pillow 12.2.0,external tool,Local package for boards and JPEG proofs,no,rights/Provenance.md,Tool not bundled
+Generative AI,production assistance,Concept code production and review assistance,no,rights/Creation.md,Disclosed
+Master frames,rendered PNG RGB16,Project scene renders,yes,04_render/Volumes.json,PaperKiteLab
+Master film,video without audio,Project conform,yes,07_output/delivery.json,PaperKiteLab
+Frame reader,utility,Project file verification and restoration,yes,05_edit/assemble.py,PaperKiteLab
+Inlet check,utility,Native mesh connectivity and inlet cross-check,yes,05_edit/inlet.py,PaperKiteLab
+Camera measurements,data,Reopened project per-frame transforms,yes,02_assets/CameraPath.csv,PaperKiteLab
+Project outline,data,Native control paths exported from the product and sets,yes,02_assets/Controls.csv,PaperKiteLab
+Editorial source,utility,Project frame order and timing,yes,05_edit/Cut.json,PaperKiteLab
+Conform and review,utility,Project command-line editor,yes,05_edit/delivery.py,PaperKiteLab
+Renderer job driver,utility,Standalone command-line launcher,yes,05_edit/native.py,PaperKiteLab
+Measurement checks,utility,CSV and timing cross-checks,yes,05_edit/readback.py,PaperKiteLab
+Reopen comparison,data,Re-rendered master image hash log,yes,08_preview/NativeFrames.json,PaperKiteLab
+Archive indexer,utility,Project versioning and packaging,yes,05_edit/seal.py,PaperKiteLab
+Screening assembler,utility,Project single-file viewer builder,yes,05_edit/review.py,PaperKiteLab

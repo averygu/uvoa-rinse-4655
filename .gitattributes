@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.blend binary
+*.gz binary
+*.abc binary
+*.uni binary
+*.vdb binary
