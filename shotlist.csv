@@ -1,0 +1,15 @@
+shot,scene,title,start,mid,end,frames,fps,seconds,camera,simulation,first_mid_last,clip,rgb16,master_pattern,master_included
+S01,S01 Rim,逐光,1,48,96,96,24,4.000,Camera 01,TuftMode,08_preview/Contact/S01.jpg,08_preview/Clips/S01.mp4,08_preview/Proof/S01/UVOA_0072.png,04_render/S01/UVOA_####.png,1
+S02,S02 Switch,开关,97,144,192,96,24,4.000,Camera 02,TuftMode,08_preview/Contact/S02.jpg,08_preview/Clips/S02.mp4,08_preview/Proof/S02/UVOA_0156.png,04_render/S02/UVOA_####.png,1
+S03,S03 Flex,刷束,193,240,288,96,24,4.000,Camera 03,TuftMode,08_preview/Contact/S03.jpg,08_preview/Clips/S03.mp4,08_preview/Proof/S03/UVOA_0242.png,04_render/S03/UVOA_####.png,1
+S04,S04 Lift,拔出,289,348,408,120,24,5.000,Camera 04,TuftMode,08_preview/Contact/S04.jpg,08_preview/Clips/S04.mp4,08_preview/Proof/S04/UVOA_0356.png,04_render/S04/UVOA_####.png,1
+S05,S05 Axle,扁轴,409,456,504,96,24,4.000,Camera 05,TuftMode,08_preview/Contact/S05.jpg,08_preview/Clips/S05.mp4,08_preview/Proof/S05/UVOA_0456.png,04_render/S05/UVOA_####.png,1
+S06,S06 Cup,插口,505,552,600,96,24,4.000,Camera 06,TuftMode,08_preview/Contact/S06.jpg,08_preview/Clips/S06.mp4,08_preview/Proof/S06/UVOA_0531.png,04_render/S06/UVOA_####.png,1
+S07,S07 Turn,转向,601,648,696,96,24,4.000,Camera 07,TuftMode,08_preview/Contact/S07.jpg,08_preview/Clips/S07.mp4,08_preview/Proof/S07/UVOA_0656.png,04_render/S07/UVOA_####.png,1
+S08,S08 Jet,水柱落下,697,741,786,90,24,3.750,Camera 08,TuftMode + FLIP,08_preview/Contact/S08.jpg,08_preview/Clips/S08.mp4,08_preview/Proof/S08/UVOA_0786.png,04_render/S08/UVOA_####.png,1
+S09,S09 Divide,左右分流,787,828,870,84,24,3.500,Camera 09,TuftMode + FLIP,08_preview/Contact/S09.jpg,08_preview/Clips/S09.mp4,08_preview/Proof/S09/UVOA_0798.png,04_render/S09/UVOA_####.png,1
+S10,S10 Drop,余滴,871,909,948,78,24,3.250,Camera 10,TuftMode + FLIP,08_preview/Contact/S10.jpg,08_preview/Clips/S10.mp4,08_preview/Proof/S10/UVOA_0924.png,04_render/S10/UVOA_####.png,1
+S11,S11 Align,对位,949,996,1044,96,24,4.000,Camera 11,TuftMode,08_preview/Contact/S11.jpg,08_preview/Clips/S11.mp4,08_preview/Proof/S11/UVOA_0996.png,04_render/S11/UVOA_####.png,1
+S12,S12 Join,落座,1045,1104,1164,120,24,5.000,Camera 12,TuftMode,08_preview/Contact/S12.jpg,08_preview/Clips/S12.mp4,08_preview/Proof/S12/UVOA_1110.png,04_render/S12/UVOA_####.png,1
+S13,S13 On,点亮,1165,1212,1260,96,24,4.000,Camera 13,TuftMode,08_preview/Contact/S13.jpg,08_preview/Clips/S13.mp4,08_preview/Proof/S13/UVOA_1239.png,04_render/S13/UVOA_####.png,1
+S14,S14 Pack,UVOA 01,1261,1350,1440,180,24,7.500,Camera 14,TuftMode,08_preview/Contact/S14.jpg,08_preview/Clips/S14.mp4,08_preview/Proof/S14/UVOA_1387.png,04_render/S14/UVOA_####.png,1

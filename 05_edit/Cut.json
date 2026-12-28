@@ -1,0 +1,165 @@
+{
+  "project": "UVOA 01",
+  "revision": 1,
+  "edit": "Straight cuts at the global frame numbers below",
+  "fps": 24,
+  "frames": 1440,
+  "source": "01_project/UVOA.blend",
+  "audio": false,
+  "edits": [
+    {
+      "shot": "S01",
+      "scene": "S01 Rim",
+      "first": 1,
+      "middle": 48,
+      "last": 96,
+      "frames": 96,
+      "caption": "Edge of light",
+      "title": "逐光",
+      "proof": 72
+    },
+    {
+      "shot": "S02",
+      "scene": "S02 Switch",
+      "first": 97,
+      "middle": 144,
+      "last": 192,
+      "frames": 96,
+      "caption": "Pulse",
+      "title": "开关",
+      "proof": 156
+    },
+    {
+      "shot": "S03",
+      "scene": "S03 Flex",
+      "first": 193,
+      "middle": 240,
+      "last": 288,
+      "frames": 96,
+      "caption": "Strands",
+      "title": "刷束",
+      "proof": 242
+    },
+    {
+      "shot": "S04",
+      "scene": "S04 Lift",
+      "first": 289,
+      "middle": 348,
+      "last": 408,
+      "frames": 120,
+      "caption": "Lift",
+      "title": "拔出",
+      "proof": 356
+    },
+    {
+      "shot": "S05",
+      "scene": "S05 Axle",
+      "first": 409,
+      "middle": 456,
+      "last": 504,
+      "frames": 96,
+      "caption": "Key",
+      "title": "扁轴",
+      "proof": 456
+    },
+    {
+      "shot": "S06",
+      "scene": "S06 Cup",
+      "first": 505,
+      "middle": 552,
+      "last": 600,
+      "frames": 96,
+      "caption": "Socket",
+      "title": "插口",
+      "proof": 531
+    },
+    {
+      "shot": "S07",
+      "scene": "S07 Turn",
+      "first": 601,
+      "middle": 648,
+      "last": 696,
+      "frames": 96,
+      "caption": "Turn",
+      "title": "转向",
+      "proof": 656
+    },
+    {
+      "shot": "S08",
+      "scene": "S08 Jet",
+      "first": 697,
+      "middle": 741,
+      "last": 786,
+      "frames": 90,
+      "caption": "First impact",
+      "title": "水柱落下",
+      "proof": 786
+    },
+    {
+      "shot": "S09",
+      "scene": "S09 Divide",
+      "first": 787,
+      "middle": 828,
+      "last": 870,
+      "frames": 84,
+      "caption": "Two paths",
+      "title": "左右分流",
+      "proof": 798
+    },
+    {
+      "shot": "S10",
+      "scene": "S10 Drop",
+      "first": 871,
+      "middle": 909,
+      "last": 948,
+      "frames": 78,
+      "caption": "Release",
+      "title": "余滴",
+      "proof": 924
+    },
+    {
+      "shot": "S11",
+      "scene": "S11 Align",
+      "first": 949,
+      "middle": 996,
+      "last": 1044,
+      "frames": 96,
+      "caption": "Return",
+      "title": "对位",
+      "proof": 996
+    },
+    {
+      "shot": "S12",
+      "scene": "S12 Join",
+      "first": 1045,
+      "middle": 1104,
+      "last": 1164,
+      "frames": 120,
+      "caption": "Seat",
+      "title": "落座",
+      "proof": 1110
+    },
+    {
+      "shot": "S13",
+      "scene": "S13 On",
+      "first": 1165,
+      "middle": 1212,
+      "last": 1260,
+      "frames": 96,
+      "caption": "Awake",
+      "title": "点亮",
+      "proof": 1239
+    },
+    {
+      "shot": "S14",
+      "scene": "S14 Pack",
+      "first": 1261,
+      "middle": 1350,
+      "last": 1440,
+      "frames": 180,
+      "caption": "UVOA 01",
+      "title": "UVOA 01",
+      "proof": 1387
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "project": "UVOA 01",
+  "title": "一束清流",
+  "version": "1.0.0",
+  "format": "electric toothbrush / product spot",
+  "stage": "master",
+  "approval": "not asserted",
+  "frames": 1440,
+  "fps": 24,
+  "seconds": 60.0,
+  "first": 1,
+  "last": 1440,
+  "shots": 14,
+  "author": "PaperKiteLab",
+  "production": "Original concept product with generative AI assistance",
+  "blender": "5.2.6 LTS",
+  "project_file": "01_project/UVOA.blend",
+  "scenes": [
+    {
+      "shot": "S01",
+      "scene": "S01 Rim",
+      "first": 1,
+      "middle": 48,
+      "last": 96,
+      "frames": 96,
+      "caption": "Edge of light",
+      "title": "逐光",
+      "proof": 72
+    },
+    {
+      "shot": "S02",
+      "scene": "S02 Switch",
+      "first": 97,
+      "middle": 144,
+      "last": 192,
+      "frames": 96,
+      "caption": "Pulse",
+      "title": "开关",
+      "proof": 156
+    },
+    {
+      "shot": "S03",
+      "scene": "S03 Flex",
+      "first": 193,
+      "middle": 240,
+      "last": 288,
+      "frames": 96,
+      "caption": "Strands",
+      "title": "刷束",
+      "proof": 242
+    },
+    {
+      "shot": "S04",
+      "scene": "S04 Lift",
+      "first": 289,
+      "middle": 348,
+      "last": 408,
+      "frames": 120,
+      "caption": "Lift",
+      "title": "拔出",
+      "proof": 356
+    },
+    {
+      "shot": "S05",
+      "scene": "S05 Axle",
+      "first": 409,
+      "middle": 456,
+      "last": 504,
+      "frames": 96,
+      "caption": "Key",
+      "title": "扁轴",
+      "proof": 456
+    },
+    {
+      "shot": "S06",
+      "scene": "S06 Cup",
+      "first": 505,
+      "middle": 552,
+      "last": 600,
+      "frames": 96,
+      "caption": "Socket",
+      "title": "插口",
+      "proof": 531
+    },
+    {
+      "shot": "S07",
+      "scene": "S07 Turn",
+      "first": 601,
+      "middle": 648,
+      "last": 696,
+      "frames": 96,
+      "caption": "Turn",
+      "title": "转向",
+      "proof": 656
+    },
+    {
+      "shot": "S08",
+      "scene": "S08 Jet",
+      "first": 697,
+      "middle": 741,
+      "last": 786,
+      "frames": 90,
+      "caption": "First impact",
+      "title": "水柱落下",
+      "proof": 786
+    },
+    {
+      "shot": "S09",
+      "scene": "S09 Divide",
+      "first": 787,
+      "middle": 828,
+      "last": 870,
+      "frames": 84,
+      "caption": "Two paths",
+      "title": "左右分流",
+      "proof": 798
+    },
+    {
+      "shot": "S10",
+      "scene": "S10 Drop",
+      "first": 871,
+      "middle": 909,
+      "last": 948,
+      "frames": 78,
+      "caption": "Release",
+      "title": "余滴",
+      "proof": 924
+    },
+    {
+      "shot": "S11",
+      "scene": "S11 Align",
+      "first": 949,
+      "middle": 996,
+      "last": 1044,
+      "frames": 96,
+      "caption": "Return",
+      "title": "对位",
+      "proof": 996
+    },
+    {
+      "shot": "S12",
+      "scene": "S12 Join",
+      "first": 1045,
+      "middle": 1104,
+      "last": 1164,
+      "frames": 120,
+      "caption": "Seat",
+      "title": "落座",
+      "proof": 1110
+    },
+    {
+      "shot": "S13",
+      "scene": "S13 On",
+      "first": 1165,
+      "middle": 1212,
+      "last": 1260,
+      "frames": 96,
+      "caption": "Awake",
+      "title": "点亮",
+      "proof": 1239
+    },
+    {
+      "shot": "S14",
+      "scene": "S14 Pack",
+      "first": 1261,
+      "middle": 1350,
+      "last": 1440,
+      "frames": 180,
+      "caption": "UVOA 01",
+      "title": "UVOA 01",
+      "proof": 1387
+    }
+  ],
+  "render": {
+    "resolution": [
+      1280,
+      720
+    ],
+    "format": "PNG RGB16",
+    "samples": 20,
+    "backend": "Cycles CPU",
+    "display": "sRGB",
+    "view": "Khronos PBR Neutral",
+    "look": "None",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "output": "//../04_render/Snn/UVOA_####.png",
+    "sequence_included": true
+  },
+  "simulation": {
+    "native": "03_cache/Bath/Rinse.blend",
+    "native_bake": "03_cache/Bath/bath",
+    "native_frames": [
+      1,
+      252
+    ],
+    "film_frames": [
+      697,
+      948
+    ],
+    "surface": "03_cache/Surface/clips.json",
+    "bending": "03_cache/TuftMode.csv",
+    "verification": "08_preview/NativeAudit.json",
+    "model": "One shared 24-joint response bake. FLIP surface in S08, S09, S10 only."
+  },
+  "source_map": {
+    "controls": "02_assets/Controls.csv",
+    "cameras": "02_assets/CameraPath.csv",
+    "renderer": "05_edit/native.py",
+    "requires_in_app_python": false,
+    "table_check": "05_edit/readback.py",
+    "camera_proofs": "08_preview/NativeFrames.json",
+    "camera_proofs_matched": 56,
+    "workflow": "05_edit/Workflow.md",
+    "scope": "Editable native files, caches, source footage, editorial source and standalone utilities. No production plugins bundled or required."
+  },
+  "edit": "05_edit/Cut.json",
+  "post": "Straight cut using 05_edit/delivery.py and external FFmpeg 6.0",
+  "audio": "Silent",
+  "master": {
+    "filename": "UVOA_01_master.mp4",
+    "sha256": "97e216a113108e9fb0858022e2d4f94050586b0fef3430f95dfe1dc02c7880ee",
+    "frames": 1440,
+    "rate": 24,
+    "duration": "60",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "bytes": 31025667,
+    "video_only": true,
+    "unique_decoded": 1440,
+    "adjacent_repeat_1based": []
+  },
+  "master_path": "07_output/UVOA_01_master.mp4",
+  "preview": {
+    "path": "08_preview/UVOA-01.html",
+    "video": "08_preview/UVOA_01_proxy.mp4",
+    "rendered_frames": 1440,
+    "resolution": [
+      512,
+      288
+    ],
+    "samples": 6,
+    "stills": "08_preview/Proof",
+    "matched": "08_preview/Match",
+    "contacts": "08_preview/Contact",
+    "cuts": "08_preview/Clips",
+    "sample_count": 14,
+    "match_count": 42
+  },
+  "rights": {
+    "chain": "rights/Creation.md",
+    "inventory": "rights/BOM.csv",
+    "evidence": "rights/Provenance.md",
+    "attachment": "rights/Attachment.md",
+    "condition": "Use and transfer limited to the agreed transaction. No signatures represented."
+  },
+  "files_including_index": 2838,
+  "hash_list": "Checksums.sha256",
+  "hash_scheme": "SHA-256 for every listed regular file except the index itself",
+  "distribution": {
+    "type": "git_core_plus_fourteen_frame_volumes",
+    "index": "04_render/Volumes.json",
+    "volume_hashes": "04_render/VolumeHashes.sha256",
+    "core_files": 1398,
+    "sequence_files": 1440,
+    "instructions": "04_render/Readme.md",
+    "assembly": "05_edit/assemble.py",
+    "media_report": "07_output/Inspection.json"
+  }
+}
